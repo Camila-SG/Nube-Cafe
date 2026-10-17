@@ -4,6 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contacto | Nube Café</title>
+<!-- Google Fonts: Cormorant Garamond y Lato -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Vinculación del CSS externo -->
+    <link rel="stylesheet" href="../styles/styles.css"><!-- Salimos de pages/ con ../ y entramos a styles/ -->
 </head>
 <body>
 <header> 
@@ -26,31 +32,30 @@
     </section>
     <section>
     <h2>Formulario de Contacto  </h2> 
-    <form>
-        <p>
-            <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre">
-        </p>
+<form>
+    <p>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+    </p>
 
-        <p>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email">
-        </p>
+    <p>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </p>
 
-        <p>
-            <label for="mensaje">Mensaje:</label>
-            <textarea id="mensaje" name="mensaje"></textarea>
-        </p>
+    <p>
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje aquí..." required></textarea>
+    </p>
 
-        <button type="submit">Enviar</button>
-    </form>
+    <button type="submit">Enviar</button>
+</form>
 </section>
 <section>
     <h2>Nuestra comunidad cafetera</h2>
     <figure>
         <img src="../assets/contacto-cafe.avif" 
-            alt="Personas compartiendo café en una cafetería"  
-            width="500">
+            alt="Personas compartiendo café en una cafetería">
         <figcaption>El café une personas y culturas alrededor del mundo. </figcaption>
         </figure>
 </section>
@@ -66,9 +71,9 @@
 </main>
 
 <footer>
-    <p> © 2026 Nube Café. Todos los derechos reservados.</p>
-    <a href="https://www.instagram.com" target="_blank">Instagram</a> 
-    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+<p>&copy; 2026 Nube Café. Todos los derechos reservados.</p>
+<a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
 </footer>
 </body>
 </html>

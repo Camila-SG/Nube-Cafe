@@ -1,0 +1,145 @@
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F3E8D7;
+    color: #3B2923;
+    font-family: 'Lato', sans-serif;
+    line-height: 1.7;
+}
+
+/* Tipografía de los títulos */
+
+h1,
+h2,
+h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    text-align: left;
+}
+
+h1 {
+    font-size: 42px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Estilos de los enlaces */
+
+a {
+    color: #8C4A35;
+    text-decoration: none;
+}
+
+/* Efecto al pasar el cursor sobre los enlaces */
+
+a:hover {
+    color: #3B2923;
+    text-decoration: underline;
+}
+
+/* Encabezado de la página */
+
+header {
+    text-align: left;
+    padding: 20px;
+}
+
+/* Menú de navegación */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+nav a {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+/* Efecto al pasar el cursor sobre el menú */
+
+nav a:hover {
+    background-color: #E5D2B8;
+}
+
+/* Contenido principal */
+
+main {
+    max-width: 1000px;
+    margin: 0;
+    padding: 20px;
+    text-align: left;
+}
+
+/* Secciones de la página */
+
+section {
+    padding: 20px;
+    text-align: left;
+}
+
+/* Estilos de los párrafos */
+
+p {
+    max-width: 700px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+/* Listas dentro de las secciones */
+
+section ul {
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: left;
+}
+
+/* Imágenes */
+
+img {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 8px;
+}
+
+/* Descripciones de las imágenes */
+
+figcaption {
+    text-align: left;
+    max-width: 350px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* Pie de página */
+footer {
+    text-align: left;
+    padding: 20px;
+}
