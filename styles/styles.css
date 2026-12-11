@@ -66,8 +66,8 @@ img,
 .media-image {
     display: block;
     width: 100%;
-    max-width: 350px;
-    height: 250px;
+    max-width: 100%;
+    height: auto;
     object-fit: cover;
     border-radius: 8px;
 }
@@ -129,9 +129,14 @@ footer,
 }
 
 .site-main {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 24px;
+    grid-template-areas:
+        "intro"
+        "lista"
+        "media"
+        "articulo";
 }
 
 .content-section {
@@ -154,7 +159,32 @@ footer,
     gap: 10px;
     margin-top: 0;
 }
+.area-intro {
+    grid-area: intro;
+}
 
+.area-lista {
+    grid-area: lista;
+}
+
+.area-media {
+    grid-area: media;
+}
+
+.area-articulo {
+    grid-area: articulo;
+}
+
+@media (min-width: 1024px) {
+    .site-main {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "intro intro"
+            "lista media"
+            "articulo articulo";
+        align-items: start;
+    }
+}
 .footer-links {
     display: flex;
     gap: 16px;
