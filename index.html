@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -5,64 +6,73 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nube Café</title>
 
- <!-- Google Fonts: Cormorant Garamond y Lato --> 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Tipografías externas de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 
-    <!-- Vinculación del CSS externo -->
-<link rel="stylesheet" href="styles/styles.css">
-
+    <!-- Conecta este HTML con la hoja de estilos -->
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
-<body>
-    
-<header>
-    <h1>Nube Café</h1>
-    <p>Café de especialidad alrededor del mundo</p>
-</header>
-<nav>
-    <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="pages/argentina.html">Argentina</a></li>
-        <li><a href="pages/italia.html">Italia</a></li>
-        <li><a href="pages/etiopia.html">Etiopía</a></li>
-        <li><a href="pages/contacto.html">Contacto</a></li>
-    </ul>
-</nav>
-<main>
-    <section>
-        <h2>Bienvenidos a Nube Café</h2>
-        <p>Descubri los sabores, aromas y tradiciones del café de especialidad provenientes de diferentes partes del mundo</p>
-    </section> 
-    <section>
-        <h2>¿Qué ofrecemos?</h2>
-        <ul>
-            <li>Café de especialidad</li>
-            <li>Métodos de preparación</li>
-            <li>Granos seleccionados</li>
-            <li>Blends de la casa</li>
-        </ul>
-    </section>
-    <section>
-        <h2>Nuestro Café</h2>
-        <figure>
-            <img src="assets/cafe-principal.avif" alt="Taza de café de especialidad" width="500"> 
-            <figcaption> Café de especialidad preparado con granos seleccionados</figcaption>
-                </figure>
-    </section> 
-    <section>
-        <h2>Artículo destacado</h2>
-        <article>
-            <h3>El origen del café de especialidad</h3>
-            <p>El café de especialidad tiene sus raíces en la tradición de cultivo y procesamiento de granos de café de alta calidad. A diferencia del café comercial, el café de especialidad se enfoca en la excelencia del producto final, desde la elección de los granos hasta el método de preparación.</p>
-        </article>
-    </section>
+<body class="site-body">
+    <!-- Barra superior: logo a la izquierda y enlaces a la derecha -->
+    <header class="site-header">
+        <!-- Logo/marca a un extremo -->
+        <a class="brand-logo" href="index.html">Nube Café</a>
 
-</main> 
-<footer>
-    <p>&copy; 2026 Nube Café. Todos los derechos reservados.</p>
-    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
-    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-</footer>
+        <!-- Lista de enlaces al otro extremo -->
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/argentina.html">Argentina</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/italia.html">Italia</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/etiopia.html">Etiopía</a></li>
+                <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal con secciones flexibles -->
+    <main class="site-main">
+        <section class="content-section">
+            <h1 class="section-title">Bienvenidos a Nube Café</h1>
+            <p class="section-text">Descubrí los sabores, aromas y tradiciones del café de especialidad provenientes de diferentes partes del mundo.</p>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">¿Qué ofrecemos?</h2>
+            <ul class="section-list">
+                <li class="section-item">Café de especialidad</li>
+                <li class="section-item">Métodos de preparación</li>
+                <li class="section-item">Granos seleccionados</li>
+                <li class="section-item">Blends de la casa</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">Nuestro Café</h2>
+            <figure class="media-figure">
+                <img class="media-image" src="assets/cafe-principal.avif" alt="Taza de café de especialidad">
+                <figcaption class="media-caption">Café de especialidad preparado con granos seleccionados</figcaption>
+            </figure>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">Artículo destacado</h2>
+            <article class="featured-article">
+                <h3 class="article-title">El origen del café de especialidad</h3>
+                <p class="article-text">El café de especialidad tiene sus raíces en la tradición de cultivo y procesamiento de granos de café de alta calidad. A diferencia del café comercial, el café de especialidad se enfoca en la excelencia del producto final, desde la elección de los granos hasta el método de preparación.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <p class="footer-copy">&copy; 2026 Nube Café. Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+    </footer>
 </body>
 </html>

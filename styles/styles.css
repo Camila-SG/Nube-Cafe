@@ -1,145 +1,161 @@
-/* Configuración general */
-
+/* 1. Resetea márgenes/rellenos por defecto y hace que el padding no agrande las cajas */
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
+/* 2. Estilos base por etiqueta (para páginas que aún no usan clases nuevas) */
+body,
+.site-body {
     background-color: #F3E8D7;
     color: #3B2923;
     font-family: 'Lato', sans-serif;
     line-height: 1.7;
 }
 
-/* Tipografía de los títulos */
-
 h1,
 h2,
-h3 {
+h3,
+.brand-logo,
+.section-title,
+.article-title {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 700;
-    text-align: left;
+    color: #3B2923;
 }
 
-h1 {
-    font-size: 42px;
-    margin-top: 10px;
-    margin-bottom: 20px;
+h1,
+.brand-logo {
+    font-size: 32px;
+    text-decoration: none;
 }
 
-h2 {
+h2,
+.section-title {
     font-size: 30px;
-    margin-top: 30px;
-    margin-bottom: 15px;
 }
 
-h3 {
+h3,
+.article-title {
     font-size: 22px;
-    margin-top: 20px;
-    margin-bottom: 10px;
+    margin-bottom: 6px;
 }
 
-/* Estilos de los enlaces */
+p,
+.section-text,
+.article-text {
+    max-width: 700px;
+}
 
-a {
+a,
+.nav-link,
+.social-link {
     color: #8C4A35;
     text-decoration: none;
 }
 
-/* Efecto al pasar el cursor sobre los enlaces */
-
-a:hover {
+a:hover,
+.nav-link:hover,
+.social-link:hover {
     color: #3B2923;
     text-decoration: underline;
 }
 
-/* Encabezado de la página */
-
-header {
-    text-align: left;
-    padding: 20px;
-}
-
-/* Menú de navegación */
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    text-align: left;
-}
-
-nav a {
-    display: inline-block;
-    padding: 8px 12px;
-    border-radius: 4px;
-}
-
-/* Efecto al pasar el cursor sobre el menú */
-
-nav a:hover {
-    background-color: #E5D2B8;
-}
-
-/* Contenido principal */
-
-main {
-    max-width: 1000px;
-    margin: 0;
-    padding: 20px;
-    text-align: left;
-}
-
-/* Secciones de la página */
-
-section {
-    padding: 20px;
-    text-align: left;
-}
-
-/* Estilos de los párrafos */
-
-p {
-    max-width: 700px;
-    line-height: 1.7;
-    text-align: left;
-}
-
-/* Listas dentro de las secciones */
-
-section ul {
-    list-style-position: inside;
-    padding-left: 0;
-    text-align: left;
-}
-
-/* Imágenes */
-
-img {
+img,
+.media-image {
     display: block;
     width: 100%;
     max-width: 350px;
     height: 250px;
     object-fit: cover;
-    margin: 0;
     border-radius: 8px;
 }
 
-/* Descripciones de las imágenes */
-
-figcaption {
-    text-align: left;
-    max-width: 350px;
+figcaption,
+.media-caption {
     margin-top: 8px;
     font-size: 14px;
 }
 
-/* Pie de página */
-footer {
-    text-align: left;
+main,
+.site-main {
+    max-width: 1000px;
+    margin: 0 auto;
     padding: 20px;
+}
+
+section,
+.content-section {
+    padding: 20px;
+    margin-bottom: 12px;
+    background-color: #FAF3E8;
+    border-radius: 8px;
+}
+
+footer,
+.site-footer {
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* 3. Layout Flexbox en index.html y pages/argentina.html */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+.nav-link:hover {
+    background-color: #E5D2B8;
+    text-decoration: none;
+}
+
+.site-main {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.content-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 0;
+}
+
+.section-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 20px;
+}
+
+.site-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 0;
+}
+
+.footer-links {
+    display: flex;
+    gap: 16px;
 }

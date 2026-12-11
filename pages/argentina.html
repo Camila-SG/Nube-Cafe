@@ -4,70 +4,72 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Café en Argentina | Nube Café</title>
-<!-- Google Fonts: Cormorant Garamond y Lato -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Vinculación del CSS externo -->
-    <link rel="stylesheet" href="../styles/styles.css"><!-- Salimos de pages/ con ../ y entramos a styles/ -->
-</head>
 
-<body>
-    <header> 
-        <h1>Nube Café</h1>
-        <p>Café de especialidad alrededor del mundo</p>
+    <!-- Tipografías externas de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Sube de pages/ con ../ para entrar a styles/styles.css -->
+    <link rel="stylesheet" href="../styles/styles.css">
+</head>
+<body class="site-body">
+    <!-- Barra superior: logo a la izquierda y enlaces a la derecha -->
+    <header class="site-header">
+        <a class="brand-logo" href="../index.html">Nube Café</a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul class="nav-list">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="argentina.html">Argentina</a></li>
+                <li class="nav-item"><a class="nav-link" href="italia.html">Italia</a></li>
+                <li class="nav-item"><a class="nav-link" href="etiopia.html">Etiopía</a></li>
+                <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="../index.html">Inicio</a></li>
-            <li><a href="argentina.html">Argentina </a> </li>
-            <li><a href="italia.html">Italia</a></li>
-            <li><a href="etiopia.html">Etiopía</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-    </nav> 
-    
-    <main>
-        <section>
-            <h2>La cultura cafetera Argentina</h2>
-            <p>Argentina posee una fuerte tradición de cafeterías donde amigos, familias y compañeros de trabajo se reúnen para conversar y compartir un buen café. Buenos Aires es reconocida por sus históricos cafés y por el crecimiento de las cafeterías de especialidad.</p>
+    <!-- Contenido principal con secciones flexibles -->
+    <main class="site-main">
+        <section class="content-section">
+            <h1 class="section-title">La cultura cafetera Argentina</h1>
+            <p class="section-text">Argentina posee una fuerte tradición de cafeterías donde amigos, familias y compañeros de trabajo se reúnen para conversar y compartir un buen café. Buenos Aires es reconocida por sus históricos cafés y por el crecimiento de las cafeterías de especialidad.</p>
         </section>
 
-        <section>
-            <h2>Cafés destacados</h2>
-            <ul>
-                <li>Espresso</li>
-                <li>Cortado</li>
-                <li>Lágrima</li>
-                <li>Café con leche</li>
-            </ul> 
-        </section> 
+        <section class="content-section">
+            <h2 class="section-title">Cafés destacados</h2>
+            <ul class="section-list">
+                <li class="section-item">Espresso</li>
+                <li class="section-item">Cortado</li>
+                <li class="section-item">Lágrima</li>
+                <li class="section-item">Café con leche</li>
+            </ul>
+        </section>
 
-        <section>
-            <h2>Una experiencia única</h2>
-            <figure>
-                <img src="../assets/cafe-argentina.avif" 
-                    alt="Taza de café servida en una cafetería tradicional argentina">
-
-            <figcaption> El café forma parte de la identidad cultural argentina </figcaption>
+        <section class="content-section">
+            <h2 class="section-title">Una experiencia única</h2>
+            <figure class="media-figure">
+                <img class="media-image" src="../assets/cafe-argentina.avif" alt="Taza de café servida en una cafetería tradicional argentina">
+                <figcaption class="media-caption">El café forma parte de la identidad cultural argentina</figcaption>
             </figure>
         </section>
 
-        <section>
-            <h2>Artículo destacado</h2>
-            <article> 
-                <h3>El auge del café de especialidad </h3>
-                <p>Durante los últimos años, las cafeterías de especialidad han crecido en todo el país. Estos establecimientos buscan ofrecer granos de alta calidad, métodos de extracción precisos y una experiencia gastronómica más completa.</p>
+        <section class="content-section">
+            <h2 class="section-title">Artículo destacado</h2>
+            <article class="featured-article">
+                <h3 class="article-title">El auge del café de especialidad</h3>
+                <p class="article-text">Durante los últimos años, las cafeterías de especialidad han crecido en todo el país. Estos establecimientos buscan ofrecer granos de alta calidad, métodos de extracción precisos y una experiencia gastronómica más completa.</p>
             </article>
         </section>
     </main>
-    <footer>
-        <p>&copy; 2026 Nube Café. Todos los derechos reservados. </p>
-<a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
-<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <p class="footer-copy">&copy; 2026 Nube Café. Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
     </footer>
-
 </body>
-
 </html>
