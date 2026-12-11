@@ -1,5 +1,7 @@
 /* 1. Resetea márgenes/rellenos por defecto y hace que el padding no agrande las cajas */
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -50,16 +52,38 @@ p,
 
 a,
 .nav-link,
-.social-link {
+.social-link,
+.brand-logo {
     color: #8C4A35;
     text-decoration: none;
+    transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
 a:hover,
 .nav-link:hover,
-.social-link:hover {
+.social-link:hover,
+.brand-logo:hover {
     color: #3B2923;
     text-decoration: underline;
+}
+
+a:focus,
+.nav-link:focus,
+.social-link:focus,
+.brand-logo:focus,
+button:focus,
+.cafe-btn:focus {
+    outline: 2px solid #8C4A35;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+
+a:active,
+.nav-link:active,
+.social-link:active,
+.brand-logo:active {
+    transform: translateY(1px);
+    color: #3B2923;
 }
 
 img,
@@ -99,14 +123,24 @@ footer,
     margin-top: 20px;
 }
 
-/* 3. Layout Flexbox en index.html y pages/argentina.html */
+/* 3. Navbar de Bootstrap y layout Flexbox */
 .site-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    padding: 20px;
+    padding: 12px 20px;
+    background-color: #FAF3E8;
+    border-bottom: 1px solid #E5D2B8;
+}
+
+.navbar-toggler {
+    border-color: #8C4A35;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar-toggler:hover {
+    background-color: #E5D2B8;
+}
+
+.navbar-toggler:active {
+    transform: scale(0.96);
 }
 
 .nav-list {
@@ -115,6 +149,7 @@ footer,
     flex-wrap: wrap;
     gap: 20px;
     list-style: none;
+    margin-bottom: 0;
 }
 
 .nav-link {
@@ -128,6 +163,63 @@ footer,
     text-decoration: none;
 }
 
+/* 4. Componentes de Bootstrap (Carousel, Cards y Botones) con estados interactivos */
+.bootstrap-showcase {
+    background-color: #FAF3E8;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.cafe-card {
+    background-color: #F3E8D7;
+    border: 1px solid #E5D2B8;
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.cafe-card:hover {
+    transform: translateY(-4px);
+    border-color: #8C4A35;
+    box-shadow: 0 8px 18px rgba(59, 41, 35, 0.14);
+}
+
+.cafe-card:focus-within {
+    border-color: #8C4A35;
+    box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.2);
+}
+
+.cafe-card:active {
+    transform: translateY(-1px);
+}
+
+.cafe-btn,
+button[type="submit"] {
+    background-color: #8C4A35;
+    color: #FAF3E8;
+    border: 1px solid #8C4A35;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 700;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.cafe-btn:hover,
+button[type="submit"]:hover {
+    background-color: #3B2923;
+    border-color: #3B2923;
+    color: #FAF3E8;
+}
+
+.cafe-btn:active,
+button[type="submit"]:active {
+    background-color: #E5D2B8;
+    border-color: #8C4A35;
+    color: #3B2923;
+    transform: scale(0.98);
+}
+
+/* 5. Layout CSS Grid en .site-main y secciones internas */
 .site-main {
     display: grid;
     grid-template-columns: 1fr;
@@ -159,6 +251,7 @@ footer,
     gap: 10px;
     margin-top: 0;
 }
+
 .area-intro {
     grid-area: intro;
 }
@@ -185,6 +278,7 @@ footer,
         align-items: start;
     }
 }
+
 .footer-links {
     display: flex;
     gap: 16px;
