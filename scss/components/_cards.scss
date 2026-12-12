@@ -1,0 +1,27 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.cafe-card {
+  background-color: $color-fondo-principal;
+  border: 1px solid $color-borde-suave;
+  border-radius: $radio-borde;
+  transition:
+    transform $transicion-base,
+    box-shadow $transicion-base,
+    border-color $transicion-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: $color-acento;
+    box-shadow: 0 8px 18px $color-sombra-card;
+  }
+
+  &:focus-within {
+    border-color: $color-acento;
+    box-shadow: 0 0 0 3px $color-sombra-card-focus;
+  }
+
+  &:active {
+    transform: translateY(-1px);
+  }
+}

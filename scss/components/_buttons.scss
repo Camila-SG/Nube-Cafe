@@ -1,0 +1,35 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.cafe-btn,
+button[type="submit"] {
+  background-color: $color-acento;
+  color: $color-superficie;
+  border: 1px solid $color-acento;
+  border-radius: $radio-borde-boton;
+  padding: 8px 16px;
+  font-family: $fuente-cuerpo;
+  font-weight: 700;
+  transition:
+    background-color $transicion-base,
+    color $transicion-base,
+    transform $transicion-rapida,
+    box-shadow $transicion-base;
+
+  &:hover {
+    background-color: $color-texto-principal;
+    border-color: $color-texto-principal;
+    color: $color-superficie;
+  }
+
+  &:focus {
+    @include foco-accesible;
+  }
+
+  &:active {
+    background-color: $color-borde-suave;
+    border-color: $color-acento;
+    color: $color-texto-principal;
+    transform: scale(0.98);
+  }
+}

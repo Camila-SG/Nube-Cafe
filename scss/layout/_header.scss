@@ -1,0 +1,7 @@
+@use "../utilities/variables" as *;
+
+.site-header {
+  padding: 12px 20px;
+  background-color: $color-superficie;
+  border-bottom: 1px solid $color-borde-suave;
+}

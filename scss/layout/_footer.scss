@@ -1,0 +1,20 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+footer,
+.site-footer {
+  padding: 20px;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  @include enlace-interactivo;
+}
