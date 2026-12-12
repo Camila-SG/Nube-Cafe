@@ -7,7 +7,7 @@
     box-sizing: border-box;
 }
 
-/* 2. Estilos base por etiqueta (para páginas que aún no usan clases nuevas) */
+/* 2. Estilos base por etiqueta y clases del proyecto */
 body,
 .site-body {
     background-color: #F3E8D7;
@@ -268,6 +268,30 @@ button[type="submit"]:active {
     grid-area: articulo;
 }
 
+/* Adaptación mobile */
+@media (max-width: 767.98px) {
+    h1,
+    .brand-logo {
+        font-size: 26px;
+    }
+
+    h2,
+    .section-title {
+        font-size: 24px;
+    }
+
+    .site-main,
+    .bootstrap-showcase {
+        padding: 14px;
+    }
+
+    .nav-list {
+        gap: 8px;
+        align-items: flex-start;
+    }
+}
+
+/* Adaptación desktop */
 @media (min-width: 1024px) {
     .site-main {
         grid-template-columns: 1fr 1fr;
