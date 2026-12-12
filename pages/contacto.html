@@ -15,6 +15,8 @@
 
     <!-- Vinculación del CSS externo -->
     <link rel="stylesheet" href="../styles/styles.css">
+    <!-- Estilos de la biblioteca externa AOS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
 </head>
 
 <body class="site-body">
@@ -47,7 +49,7 @@
             <p class="section-text">¿Tienes consultas sobre nuestros cafés de especialidad o deseas conocer más sobre las diferentes culturas cafeteras del mundo? Envíanos un mensaje.</p>
         </section>
 
-        <section class="content-section area-lista">
+        <section class="content-section area-lista"data-aos="fade-up" >
             <h2 class="section-title">Formulario de Contacto</h2>
             <form class="d-flex flex-column gap-3">
                 <div>
@@ -96,5 +98,15 @@
 
     <!-- Bootstrap 5 JS Bundle vía CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Biblioteca externa AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Inicialización de AOS -->
+<script>
+AOS.init({
+    duration: 800,
+    once: true
+});
+</script>
 </body>
 </html>

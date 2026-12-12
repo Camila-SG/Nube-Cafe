@@ -1,6 +1,8 @@
+
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+// BOTONES DE NUBE CAFÉ
 .cafe-btn,
 button[type="submit"] {
   background-color: $color-acento;
@@ -10,11 +12,11 @@ button[type="submit"] {
   padding: 8px 16px;
   font-family: $fuente-cuerpo;
   font-weight: 700;
-  transition:
-    background-color $transicion-base,
-    color $transicion-base,
-    transform $transicion-rapida,
-    box-shadow $transicion-base;
+
+  @include transicion-interactiva(
+    all,
+    $transicion-base
+  );
 
   &:hover {
     background-color: $color-texto-principal;
@@ -31,5 +33,13 @@ button[type="submit"] {
     border-color: $color-acento;
     color: $color-texto-principal;
     transform: scale(0.98);
+  }
+}
+
+// RESPONSIVE: TABLETS Y ESCRITORIO
+@media (min-width: 768px) {
+  .cafe-btn,
+  button[type="submit"] {
+    padding: 8px 16px;
   }
 }

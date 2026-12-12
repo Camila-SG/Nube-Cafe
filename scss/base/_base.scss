@@ -1,6 +1,7 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+// RESET GENERAL
 *,
 *::before,
 *::after {
@@ -9,6 +10,7 @@
   box-sizing: border-box;
 }
 
+// ESTILOS GENERALES
 body,
 .site-body {
   background-color: $color-fondo-principal;
@@ -17,10 +19,12 @@ body,
   line-height: $altura-linea-base;
 }
 
+// ENLACES
 a {
   @include enlace-interactivo;
 }
 
+// IMÁGENES
 img,
 .media-image {
   display: block;
@@ -31,34 +35,48 @@ img,
   border-radius: $radio-borde;
 }
 
+// CONTENIDO PRINCIPAL
 main,
 .site-main {
   max-width: $ancho-max-main;
   margin: 0 auto;
-  padding: 20px;
+  padding: 14px;
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
+
   grid-template-areas:
     "intro"
     "lista"
     "media"
     "articulo";
+}
 
-  @include hasta-mobile {
-    padding: 14px;
+// TABLETS: desde 768px
+@media (min-width: 768px) {
+  main,
+  .site-main {
+    padding: 20px;
+    gap: 28px;
   }
+}
 
-  @include desde-desktop {
+// ESCRITORIO: desde 1024px
+@include desde-desktop {
+  main,
+  .site-main {
     grid-template-columns: 1fr 1fr;
+
     grid-template-areas:
       "intro intro"
       "lista media"
       "articulo articulo";
+
     align-items: start;
   }
 }
 
+// SECCIONES
 section,
 .content-section {
   padding: 20px;
@@ -70,35 +88,41 @@ section,
   gap: 12px;
 }
 
+// LISTAS
 .section-list {
-display: flex;
-flex-direction: column;
-gap: 8px;
-padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 20px;
 }
 
+// ÁREAS DEL GRID
 .area-intro {
-grid-area: intro;
+  grid-area: intro;
 }
 
 .area-lista {
-grid-area: lista;
+  grid-area: lista;
 }
 
 .area-media {
-grid-area: media;
+  grid-area: media;
 }
 
 .area-articulo {
-grid-area: articulo;
+  grid-area: articulo;
 }
 
+// SECCIÓN DE COMPONENTES BOOTSTRAP
 .bootstrap-showcase {
-background-color: $color-superficie;
-border-radius: $radio-borde;
-padding: 24px;
-
-@include hasta-mobile {
-    padding: 14px;
+  background-color: $color-superficie;
+  border-radius: $radio-borde;
+  padding: 14px;
 }
+
+// TABLETS Y ESCRITORIO
+@media (min-width: 768px) {
+  .bootstrap-showcase {
+    padding: 24px;
+  }
 }

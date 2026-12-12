@@ -1,19 +1,29 @@
 @use "variables" as *;
 
+// MIXIN PARA EL FOCO ACCESIBLE
 @mixin foco-accesible {
   outline: 2px solid $color-acento;
   outline-offset: 2px;
   box-shadow: 0 0 0 3px $color-sombra-focus;
 }
 
+// MIXIN PARA TRANSICIONES CON PARÁMETROS
+@mixin transicion-interactiva(
+  $propiedades: all,
+  $duracion: $transicion-base
+) {
+  transition: $propiedades $duracion;
+}
+
+// MIXIN PARA ENLACES INTERACTIVOS
 @mixin enlace-interactivo {
   color: $color-acento;
   text-decoration: none;
-  transition:
-    color $transicion-base,
-    background-color $transicion-base,
-    transform $transicion-rapida,
-    box-shadow $transicion-base;
+
+  @include transicion-interactiva(
+    color,
+    $transicion-base
+  );
 
   &:hover {
     color: $color-texto-principal;
@@ -30,12 +40,14 @@
   }
 }
 
+// MIXIN PARA PANTALLAS GRANDES
 @mixin desde-desktop {
   @media (min-width: $breakpoint-desktop) {
     @content;
   }
 }
 
+// MIXIN PARA PANTALLAS PEQUEÑAS
 @mixin hasta-mobile {
   @media (max-width: $breakpoint-mobile) {
     @content;

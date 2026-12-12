@@ -5,10 +5,11 @@
   background-color: $color-fondo-principal;
   border: 1px solid $color-borde-suave;
   border-radius: $radio-borde;
-  transition:
-    transform $transicion-base,
-    box-shadow $transicion-base,
-    border-color $transicion-base;
+
+  @include transicion-interactiva(
+    all,
+    $transicion-base
+  );
 
   &:hover {
     transform: translateY(-4px);

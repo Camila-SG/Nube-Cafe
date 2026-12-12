@@ -15,6 +15,8 @@
 
     <!-- Vinculación del CSS externo -->
     <link rel="stylesheet" href="../styles/styles.css">
+    <!-- Estilos de la biblioteca externa AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
 </head>
 
 <body class="site-body">
@@ -43,7 +45,7 @@
 
     <main class="site-main">
         <section class="content-section area-intro">
-            <h1 class="section-title">Etiopía: cuna del café</h1>
+            <h1 class="section-title" data-aos="fade-up">Etiopía: cuna del café</h1>
             <p class="section-text">Etiopía es considerada uno de los lugares de origen del café arábica. El café forma parte de su cultura y de sus tradiciones, y diferentes regiones del país producen granos reconocidos por sus aromas y sabores particulares.</p>
         </section>
 
@@ -85,5 +87,15 @@
 
     <!-- Bootstrap 5 JS Bundle vía CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Biblioteca externa AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Inicialización de AOS -->
+<script>
+AOS.init({
+    duration: 800,
+    once: true
+});
+</script>
 </body>
 </html>

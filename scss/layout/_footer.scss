@@ -1,6 +1,7 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+// PIE DE PÁGINA
 footer,
 .site-footer {
   padding: 20px;
@@ -10,11 +11,29 @@ footer,
   gap: 10px;
 }
 
+// ENLACES DEL FOOTER
 .footer-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
 }
 
+// ENLACES A REDES SOCIALES
 .social-link {
   @include enlace-interactivo;
+}
+
+// TABLETS: DESDE 768px
+@media (min-width: 768px) {
+  footer,
+  .site-footer {
+    padding: 20px;
+  }
+}
+
+// ESCRITORIO: DESDE 1024px
+@media (min-width: 1024px) {
+  .footer-links {
+    gap: 16px;
+  }
 }

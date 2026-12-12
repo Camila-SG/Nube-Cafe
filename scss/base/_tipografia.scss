@@ -1,50 +1,66 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+// ESTILOS COMPARTIDOS PARA LOS TÍTULOS
+%estilo-titulo {
+  font-family: $fuente-titulos;
+  font-weight: 700;
+  color: $color-texto-principal;
+}
+
+// APLICAMOS LOS ESTILOS COMPARTIDOS CON @EXTEND
 h1,
 h2,
 h3,
 .brand-logo,
 .section-title,
 .article-title {
-  font-family: $fuente-titulos;
-  font-weight: 700;
-  color: $color-texto-principal;
+  @extend %estilo-titulo;
 }
 
+// TÍTULOS PRINCIPALES
 h1,
 .brand-logo {
   font-size: $tamano-h1;
   text-decoration: none;
-
-  @include hasta-mobile {
-    font-size: $tamano-h1-mobile;
-  }
 }
 
+// SUBTÍTULOS
 h2,
 .section-title {
   font-size: $tamano-h2;
-
-  @include hasta-mobile {
-    font-size: $tamano-h2-mobile;
-  }
 }
 
+// TÍTULOS DE ARTÍCULOS
 h3,
 .article-title {
   font-size: $tamano-h3;
   margin-bottom: 6px;
 }
 
+// TEXTOS
 p,
 .section-text,
 .article-text {
   max-width: $ancho-max-texto;
 }
 
+// EPÍGRAFES DE IMÁGENES
 figcaption,
 .media-caption {
   margin-top: 8px;
   font-size: $tamano-caption;
+}
+
+// CELULARES: hasta 767.98px
+@include hasta-mobile {
+  h1,
+  .brand-logo {
+    font-size: $tamano-h1-mobile;
+  }
+
+  h2,
+  .section-title {
+    font-size: $tamano-h2-mobile;
+  }
 }
