@@ -1,309 +1,336 @@
-/* 1. Resetea márgenes/rellenos por defecto y hace que el padding no agrande las cajas */
-*,
-*::before,
-*::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-/* 2. Estilos base por etiqueta y clases del proyecto */
-body,
-.site-body {
-    background-color: #F3E8D7;
-    color: #3B2923;
-    font-family: 'Lato', sans-serif;
-    line-height: 1.7;
-}
-
 h1,
 h2,
 h3,
 .brand-logo,
 .section-title,
 .article-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 700;
-    color: #3B2923;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  color: #3B2923;
 }
 
 h1,
 .brand-logo {
-    font-size: 32px;
-    text-decoration: none;
+  font-size: 32px;
+  text-decoration: none;
+}
+@media (max-width: 767.98px) {
+  h1,
+  .brand-logo {
+    font-size: 26px;
+  }
 }
 
 h2,
 .section-title {
-    font-size: 30px;
+  font-size: 30px;
+}
+@media (max-width: 767.98px) {
+  h2,
+  .section-title {
+    font-size: 24px;
+  }
 }
 
 h3,
 .article-title {
-    font-size: 22px;
-    margin-bottom: 6px;
+  font-size: 22px;
+  margin-bottom: 6px;
 }
 
 p,
 .section-text,
 .article-text {
-    max-width: 700px;
-}
-
-a,
-.nav-link,
-.social-link,
-.brand-logo {
-    color: #8C4A35;
-    text-decoration: none;
-    transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-}
-
-a:hover,
-.nav-link:hover,
-.social-link:hover,
-.brand-logo:hover {
-    color: #3B2923;
-    text-decoration: underline;
-}
-
-a:focus,
-.nav-link:focus,
-.social-link:focus,
-.brand-logo:focus,
-button:focus,
-.cafe-btn:focus {
-    outline: 2px solid #8C4A35;
-    outline-offset: 2px;
-    box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
-}
-
-a:active,
-.nav-link:active,
-.social-link:active,
-.brand-logo:active {
-    transform: translateY(1px);
-    color: #3B2923;
-}
-
-img,
-.media-image {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    object-fit: cover;
-    border-radius: 8px;
+  max-width: 700px;
 }
 
 figcaption,
 .media-caption {
-    margin-top: 8px;
-    font-size: 14px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+.site-body {
+  background-color: #F3E8D7;
+  color: #3B2923;
+  font-family: "Lato", sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: #8C4A35;
+  text-decoration: none;
+  transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+a:hover {
+  color: #3B2923;
+  text-decoration: underline;
+}
+a:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+a:active {
+  transform: translateY(1px);
+  color: #3B2923;
+}
+
+img,
+.media-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
 main,
 .site-main {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  grid-template-areas: "intro" "lista" "media" "articulo";
+}
+@media (max-width: 767.98px) {
+  main,
+  .site-main {
+    padding: 14px;
+  }
+}
+@media (min-width: 1024px) {
+  main,
+  .site-main {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "intro intro" "lista media" "articulo articulo";
+    align-items: start;
+  }
 }
 
 section,
 .content-section {
-    padding: 20px;
-    margin-bottom: 12px;
-    background-color: #FAF3E8;
-    border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 0;
+  background-color: #FAF3E8;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 20px;
+}
+
+.area-intro {
+  grid-area: intro;
+}
+
+.area-lista {
+  grid-area: lista;
+}
+
+.area-media {
+  grid-area: media;
+}
+
+.area-articulo {
+  grid-area: articulo;
+}
+
+.bootstrap-showcase {
+  background-color: #FAF3E8;
+  border-radius: 8px;
+  padding: 24px;
+}
+@media (max-width: 767.98px) {
+  .bootstrap-showcase {
+    padding: 14px;
+  }
+}
+
+.site-header {
+  padding: 12px 20px;
+  background-color: #FAF3E8;
+  border-bottom: 1px solid #E5D2B8;
+}
+
+.brand-logo {
+  color: #8C4A35;
+  text-decoration: none;
+  transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+.brand-logo:hover {
+  color: #3B2923;
+  text-decoration: underline;
+}
+.brand-logo:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+.brand-logo:active {
+  transform: translateY(1px);
+  color: #3B2923;
+}
+.brand-logo:hover {
+  text-decoration: none;
+}
+
+.navbar-toggler {
+  border-color: #8C4A35;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+.navbar-toggler:hover {
+  background-color: #E5D2B8;
+}
+.navbar-toggler:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+.navbar-toggler:active {
+  transform: scale(0.96);
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin-bottom: 0;
+}
+@media (max-width: 767.98px) {
+  .nav-list {
+    gap: 8px;
+    align-items: flex-start;
+  }
+}
+
+.nav-link {
+  color: #8C4A35;
+  text-decoration: none;
+  transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+.nav-link:hover {
+  color: #3B2923;
+  text-decoration: underline;
+}
+.nav-link:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+.nav-link:active {
+  transform: translateY(1px);
+  color: #3B2923;
+}
+.nav-link {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+.nav-link:hover {
+  background-color: #E5D2B8;
+  text-decoration: none;
 }
 
 footer,
 .site-footer {
-    padding: 20px;
-    margin-top: 20px;
-}
-
-/* 3. Navbar de Bootstrap y layout Flexbox */
-.site-header {
-    padding: 12px 20px;
-    background-color: #FAF3E8;
-    border-bottom: 1px solid #E5D2B8;
-}
-
-.navbar-toggler {
-    border-color: #8C4A35;
-    transition: background-color 0.25s ease, transform 0.2s ease;
-}
-
-.navbar-toggler:hover {
-    background-color: #E5D2B8;
-}
-
-.navbar-toggler:active {
-    transform: scale(0.96);
-}
-
-.nav-list {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    list-style: none;
-    margin-bottom: 0;
-}
-
-.nav-link {
-    display: inline-block;
-    padding: 8px 12px;
-    border-radius: 4px;
-}
-
-.nav-link:hover {
-    background-color: #E5D2B8;
-    text-decoration: none;
-}
-
-/* 4. Componentes de Bootstrap (Carousel, Cards y Botones) con estados interactivos */
-.bootstrap-showcase {
-    background-color: #FAF3E8;
-    border-radius: 8px;
-    padding: 24px;
-}
-
-.cafe-card {
-    background-color: #F3E8D7;
-    border: 1px solid #E5D2B8;
-    border-radius: 8px;
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-}
-
-.cafe-card:hover {
-    transform: translateY(-4px);
-    border-color: #8C4A35;
-    box-shadow: 0 8px 18px rgba(59, 41, 35, 0.14);
-}
-
-.cafe-card:focus-within {
-    border-color: #8C4A35;
-    box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.2);
-}
-
-.cafe-card:active {
-    transform: translateY(-1px);
-}
-
-.cafe-btn,
-button[type="submit"] {
-    background-color: #8C4A35;
-    color: #FAF3E8;
-    border: 1px solid #8C4A35;
-    border-radius: 6px;
-    padding: 8px 16px;
-    font-family: 'Lato', sans-serif;
-    font-weight: 700;
-    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
-}
-
-.cafe-btn:hover,
-button[type="submit"]:hover {
-    background-color: #3B2923;
-    border-color: #3B2923;
-    color: #FAF3E8;
-}
-
-.cafe-btn:active,
-button[type="submit"]:active {
-    background-color: #E5D2B8;
-    border-color: #8C4A35;
-    color: #3B2923;
-    transform: scale(0.98);
-}
-
-/* 5. Layout CSS Grid en .site-main y secciones internas */
-.site-main {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 24px;
-    grid-template-areas:
-        "intro"
-        "lista"
-        "media"
-        "articulo";
-}
-
-.content-section {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 0;
-}
-
-.section-list {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding-left: 20px;
-}
-
-.site-footer {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 0;
-}
-
-.area-intro {
-    grid-area: intro;
-}
-
-.area-lista {
-    grid-area: lista;
-}
-
-.area-media {
-    grid-area: media;
-}
-
-.area-articulo {
-    grid-area: articulo;
-}
-
-/* Adaptación mobile */
-@media (max-width: 767.98px) {
-    h1,
-    .brand-logo {
-        font-size: 26px;
-    }
-
-    h2,
-    .section-title {
-        font-size: 24px;
-    }
-
-    .site-main,
-    .bootstrap-showcase {
-        padding: 14px;
-    }
-
-    .nav-list {
-        gap: 8px;
-        align-items: flex-start;
-    }
-}
-
-/* Adaptación desktop */
-@media (min-width: 1024px) {
-    .site-main {
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas:
-            "intro intro"
-            "lista media"
-            "articulo articulo";
-        align-items: start;
-    }
+  padding: 20px;
+  margin-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .footer-links {
-    display: flex;
-    gap: 16px;
+  display: flex;
+  gap: 16px;
+}
+
+.social-link {
+  color: #8C4A35;
+  text-decoration: none;
+  transition: color 0.25s ease, background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+.social-link:hover {
+  color: #3B2923;
+  text-decoration: underline;
+}
+.social-link:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+.social-link:active {
+  transform: translateY(1px);
+  color: #3B2923;
+}
+
+.cafe-btn,
+button[type=submit] {
+  background-color: #8C4A35;
+  color: #FAF3E8;
+  border: 1px solid #8C4A35;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+.cafe-btn:hover,
+button[type=submit]:hover {
+  background-color: #3B2923;
+  border-color: #3B2923;
+  color: #FAF3E8;
+}
+.cafe-btn:focus,
+button[type=submit]:focus {
+  outline: 2px solid #8C4A35;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.25);
+}
+.cafe-btn:active,
+button[type=submit]:active {
+  background-color: #E5D2B8;
+  border-color: #8C4A35;
+  color: #3B2923;
+  transform: scale(0.98);
+}
+
+.cafe-card {
+  background-color: #F3E8D7;
+  border: 1px solid #E5D2B8;
+  border-radius: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.cafe-card:hover {
+  transform: translateY(-4px);
+  border-color: #8C4A35;
+  box-shadow: 0 8px 18px rgba(59, 41, 35, 0.14);
+}
+.cafe-card:focus-within {
+  border-color: #8C4A35;
+  box-shadow: 0 0 0 3px rgba(140, 74, 53, 0.2);
+}
+.cafe-card:active {
+  transform: translateY(-1px);
 }
