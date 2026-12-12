@@ -1,0 +1,43 @@
+@use "variables" as *;
+
+@mixin foco-accesible {
+  outline: 2px solid $color-acento;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px $color-sombra-focus;
+}
+
+@mixin enlace-interactivo {
+  color: $color-acento;
+  text-decoration: none;
+  transition:
+    color $transicion-base,
+    background-color $transicion-base,
+    transform $transicion-rapida,
+    box-shadow $transicion-base;
+
+  &:hover {
+    color: $color-texto-principal;
+    text-decoration: underline;
+  }
+
+  &:focus {
+    @include foco-accesible;
+  }
+
+  &:active {
+    transform: translateY(1px);
+    color: $color-texto-principal;
+  }
+}
+
+@mixin desde-desktop {
+  @media (min-width: $breakpoint-desktop) {
+    @content;
+  }
+}
+
+@mixin hasta-mobile {
+  @media (max-width: $breakpoint-mobile) {
+    @content;
+  }
+}

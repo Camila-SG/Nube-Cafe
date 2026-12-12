@@ -1,0 +1,34 @@
+// Paleta de colores de Nube Café
+$color-fondo-principal: #F3E8D7;
+$color-superficie: #FAF3E8;
+$color-texto-principal: #3B2923;
+$color-acento: #8C4A35;
+$color-borde-suave: #E5D2B8;
+$color-blanco: #FFFFFF;
+$color-sombra-card: rgba(59, 41, 35, 0.14);
+$color-sombra-focus: rgba(140, 74, 53, 0.25);
+$color-sombra-card-focus: rgba(140, 74, 53, 0.2);
+
+// Tipografías
+$fuente-titulos: 'Cormorant Garamond', serif;
+$fuente-cuerpo: 'Lato', sans-serif;
+
+// Tamaños de fuente
+$tamano-h1: 32px;
+$tamano-h2: 30px;
+$tamano-h3: 22px;
+$tamano-caption: 14px;
+$tamano-h1-mobile: 26px;
+$tamano-h2-mobile: 24px;
+$altura-linea-base: 1.7;
+
+// Espaciados, bordes y breakpoints
+$ancho-max-main: 1000px;
+$ancho-max-texto: 700px;
+$radio-borde: 8px;
+$radio-borde-boton: 6px;
+$radio-borde-link: 4px;
+$transicion-base: 0.25s ease;
+$transicion-rapida: 0.2s ease;
+$breakpoint-mobile: 767.98px;
+$breakpoint-desktop: 1024px;

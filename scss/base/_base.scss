@@ -1,0 +1,104 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+.site-body {
+  background-color: $color-fondo-principal;
+  color: $color-texto-principal;
+  font-family: $fuente-cuerpo;
+  line-height: $altura-linea-base;
+}
+
+a {
+  @include enlace-interactivo;
+}
+
+img,
+.media-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: $radio-borde;
+}
+
+main,
+.site-main {
+  max-width: $ancho-max-main;
+  margin: 0 auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  grid-template-areas:
+    "intro"
+    "lista"
+    "media"
+    "articulo";
+
+  @include hasta-mobile {
+    padding: 14px;
+  }
+
+  @include desde-desktop {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "intro intro"
+      "lista media"
+      "articulo articulo";
+    align-items: start;
+  }
+}
+
+section,
+.content-section {
+  padding: 20px;
+  margin-bottom: 0;
+  background-color: $color-superficie;
+  border-radius: $radio-borde;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-list {
+display: flex;
+flex-direction: column;
+gap: 8px;
+padding-left: 20px;
+}
+
+.area-intro {
+grid-area: intro;
+}
+
+.area-lista {
+grid-area: lista;
+}
+
+.area-media {
+grid-area: media;
+}
+
+.area-articulo {
+grid-area: articulo;
+}
+
+.bootstrap-showcase {
+background-color: $color-superficie;
+border-radius: $radio-borde;
+padding: 24px;
+
+@include hasta-mobile {
+    padding: 14px;
+}
+}
